@@ -268,6 +268,15 @@ JeffersonHernandez:
     bio: Master student
     main-subgroup: ai
 
+DanielDiaz:
+    id: "DanielDiaz"
+    display_name: "Daniel Diaz"
+    image: img/people/fotoDanielDiaz.jpeg
+    webpage: ""
+    role: master
+    bio: Master student
+    main-subgroup: ai
+
 #Undergrads
 CarlaGonzalez:
     id: "CarlaGonzalez"
